@@ -1,11 +1,18 @@
 {
     "name": "hokibgs/auth-center",
+    "description": "PHP client for logging users in through the SMB Auth Center.",
     "type": "library",
+    "keywords": ["auth", "sso"],
     "autoload": {
         "psr-4": {
             "Hokibgs\\AuthCenter\\": "src/"
         }
     },
     "minimum-stability": "stable",
-    "require": {}
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-openssl": "*"
+    }
 }
